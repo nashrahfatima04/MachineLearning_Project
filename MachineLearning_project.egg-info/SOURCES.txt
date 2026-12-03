@@ -1,0 +1,8 @@
+README.md
+setup.py
+MachineLearning_project.egg-info/PKG-INFO
+MachineLearning_project.egg-info/SOURCES.txt
+MachineLearning_project.egg-info/dependency_links.txt
+MachineLearning_project.egg-info/requires.txt
+MachineLearning_project.egg-info/top_level.txt
+src/__init__.py
