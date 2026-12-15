@@ -8,6 +8,7 @@ def error_msg_detail(error,error_detail:sys):
         tb_exc.tb_lineno,
         str(error)
     )
+    return error_msg
 class CustomException(Exception):
     def __init__(self, error_message,error_det:sys):
         super().__init__(error_message)
